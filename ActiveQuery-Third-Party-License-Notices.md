@@ -17,7 +17,7 @@ respective Third Party Notices and Terms & Conditions are listed as following;
 MIT License (MIT)
 ***
 
-i)   Angular Guide | Copyright (c) 2010-2021 Google LLC | https://github.com/angular/angular/tree/master/aio/content
+1. Angular Guide - Copyright (c) 2010-2021 Google LLC - https://github.com/angular/angular/tree/master/aio/content
 <details>
   <summary>Read License</summary>
 
@@ -49,7 +49,7 @@ SOFTWARE.
 ***
 CC BY 3.0
 ***
-i) Chef Contributing | Copyright (c) Progress Software Corporation | https://wiki.openstack.org/wiki/Chef/Contributing
+1. Chef Contributing - Copyright (c) Progress Software Corporation - https://wiki.openstack.org/wiki/Chef/Contributing
 <details>
   <summary>Read License</summary>
 
@@ -106,8 +106,8 @@ Creative Commons may be contacted at http://creativecommons.org/.
 ***
 CC BY 4.0
 ***
-i)    Contributor Covenant | Copyright (c) Coraline Ada Ehmke | https://github.com/EthicalSource/contributor_covenant
-ii)   Angular coding style guide | Copyright (c) 2010-2021 Google LLC | https://angular.io/guide/styleguide 
+1. Contributor Covenant - Copyright (c) Coraline Ada Ehmke - https://github.com/EthicalSource/contributor_covenant
+2. Angular coding style guide - Copyright (c) 2010-2021 Google LLC - https://angular.io/guide/styleguide 
 
 
 <details>
