@@ -53,5 +53,4 @@ Further details of specific policies and their enforcement may be posted separat
 [DCO]: DCO.md
 [LI]: LICENSE.md
 
-ActiveQuery Compliance Framework - Copyright © 2018 - Present Syed Kazmi
 
