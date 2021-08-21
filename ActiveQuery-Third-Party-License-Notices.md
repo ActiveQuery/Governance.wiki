@@ -18,6 +18,10 @@ MIT License (MIT)
 ***
 
 i)   Angular Guide | Copyright (c) 2010-2021 Google LLC | https://github.com/angular/angular/tree/master/aio/content
+<details>
+  <summary>Read License</summary>
+
+```
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -37,11 +41,19 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
+```
+</details>
+
+
 
 ***
 CC BY 3.0
 ***
 i) Chef Contributing | Copyright (c) Progress Software Corporation | https://wiki.openstack.org/wiki/Chef/Contributing
+<details>
+  <summary>Read License</summary>
+
+```
 
 CREATIVE COMMONS CORPORATION IS NOT A LAW FIRM AND DOES NOT PROVIDE LEGAL SERVICES. DISTRIBUTION OF THIS LICENSE DOES NOT CREATE 
 AN ATTORNEY-CLIENT RELATIONSHIP. CREATIVE COMMONS PROVIDES THIS INFORMATION ON AN "AS-IS" BASIS. CREATIVE COMMONS MAKES NO WARRANTIES 
@@ -87,11 +99,21 @@ Creative Commons is not a party to this License, and makes no warranty whatsoeve
 
 Creative Commons may be contacted at http://creativecommons.org/.
 
+````
+
+</details>
+
 ***
 CC BY 4.0
 ***
 i)    Contributor Covenant | Copyright (c) Coraline Ada Ehmke | https://github.com/EthicalSource/contributor_covenant
 ii)   Angular coding style guide | Copyright (c) 2010-2021 Google LLC | https://angular.io/guide/styleguide 
+
+
+<details>
+  <summary>Read License</summary>
+
+````
 
 creative Commons Corporation ("Creative Commons") is not a law firm and
 does not provide legal services or legal advice. Distribution of
@@ -480,3 +502,7 @@ the avoidance of doubt, this paragraph does not form part of the
 public licenses.
 
 Creative Commons may be contacted at creativecommons.org.
+
+````
+
+</details>
