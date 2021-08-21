@@ -8,7 +8,7 @@ Open Software License v. 3.0 and applies to all parts of this Compliance
 Framework, except where indicated. 
 
 
-# Copyright © 2018 - Present Syed Kazmi 
+## Copyright © 2018 - Present Syed Kazmi 
 
 <details>
   <summary>OPEN SOFTWARE LICENSE v. 3.0 (OSL-3.0)</summary>
