@@ -1,5 +1,3 @@
-# ActiveQuery Compliance Framework v21.1
-
 [![](https://gpvc.arturio.dev/ActiveQ)](#)
 [![](https://img.shields.io/badge/Coverage-100%25-brightgreen)](#)
 [![](https://img.shields.io/badge/Open%20Source%20License-OSL%203.0-brightgreen)](#)
